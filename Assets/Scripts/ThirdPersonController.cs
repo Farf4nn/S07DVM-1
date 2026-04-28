@@ -14,7 +14,7 @@ public class ThirdPersonController : MonoBehaviour
     [FoldoutGroup("References")]
     public CinemachineCamera characterAimCamera;
     [FoldoutGroup("References")]
-  //  public Animator animator;
+    public LineRenderer WeaponShooterAnchor;
 
 
     [FoldoutGroup("Controller")]
@@ -258,6 +258,11 @@ public class ThirdPersonController : MonoBehaviour
             }
         }
     }
+    private void OnAttack(InputAction.CallbackContext context)
+    {
+        Debug.Log("Attack");
+    }
+    //hit.point
     public float GetSpeed()
     {
         return Mathf.Abs(controller.velocity.magnitude);
